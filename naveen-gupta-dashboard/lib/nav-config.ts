@@ -81,7 +81,7 @@ export interface SystemMetric {
 // real credentials framed as "system components" that are all "checking out"
 export const systemMetrics: SystemMetric[] = [
   { id: "status", label: "STATUS", value: "ONLINE", tone: "live" },
-  { id: "degree", label: "B.TECH · CSE", value: "BPIT — CGPA 9.3 / 10.0", tone: "vector" },
+  { id: "degree", label: "B.TECH · CSE", value: "BPIT — CGPA 9.39 / 10.0", tone: "vector" },
   { id: "cert", label: "CERTIFIED", value: "Oracle · Agentic AI Foundations Associate", tone: "fusion" },
   { id: "track", label: "FOCUS", value: "LLM & Agentic AI Systems", tone: "keyword" },
 ];

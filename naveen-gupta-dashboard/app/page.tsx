@@ -21,15 +21,28 @@ export default function Home() {
       {/* Main Container */}
       <div className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col justify-between px-6 py-8 sm:px-10 lg:px-16">
         {/* Navigation Bar / Branding Header */}
-        <header className="flex items-center justify-between py-4">
-          <div className="flex items-center gap-2">
+        <header className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-3 py-4">
+          <div className="flex items-center justify-self-center md:justify-self-start gap-2">
             <div className="h-2.5 w-2.5 rounded-full bg-amber-500 shadow-glow" />
             <span className="font-mono text-xs font-bold tracking-wider text-slate-900 dark:text-slate-100">
               Welcome! Good to see you
             </span>
           </div>
 
-          <div className="hidden sm:flex items-center gap-2 font-mono text-xs text-slate-600 dark:text-slate-400">
+          {/* Top-Center Open to Work Transparent Badge */}
+          <div className="order-first md:order-none justify-self-center">
+            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-600/40 dark:border-emerald-400/35 bg-transparent backdrop-blur-sm px-4 py-1.5 shadow-sm">
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+              </span>
+              <span className="font-mono text-xs font-semibold tracking-wide text-emerald-700 dark:text-emerald-300">
+                Open to Work
+              </span>
+            </div>
+          </div>
+
+          <div className="hidden md:flex items-center justify-self-end gap-2 font-mono text-xs text-slate-600 dark:text-slate-400 md:pr-12 xl:pr-0 text-right">
             <span>Rohini, Delhi, India</span>
             <span>·</span>
             <span>AI & Full-Stack Developer</span>

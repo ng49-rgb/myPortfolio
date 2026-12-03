@@ -182,7 +182,7 @@ export function SectionModal({ sectionId, onClose }: SectionModalProps) {
                 {/* Certifications */}
                 <div>
                   <h4 className="text-xs font-mono uppercase tracking-wider text-amber-400 mb-3">
-                    Certifications & Achievements
+                    Training & Certifications
                   </h4>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     {resumeData.certifications.map((cert, i) => (
@@ -194,6 +194,30 @@ export function SectionModal({ sectionId, onClose }: SectionModalProps) {
                         )}
                       </div>
                     ))}
+                  </div>
+                </div>
+
+                {/* Achievements & Additional Info */}
+                <div>
+                  <h4 className="text-xs font-mono uppercase tracking-wider text-amber-400 mb-3">
+                    Achievements & Additional Information
+                  </h4>
+                  <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4 space-y-2">
+                    <ul className="list-disc list-inside space-y-1.5 text-xs text-slate-300">
+                      {resumeData.achievements.map((item, i) => (
+                        <li key={i}>{item}</li>
+                      ))}
+                    </ul>
+                    <div className="pt-2 border-t border-slate-800/80 flex flex-wrap gap-x-6 gap-y-1 text-[11px] text-slate-400">
+                      <span>
+                        <strong className="text-slate-200">Languages:</strong>{" "}
+                        {resumeData.additionalInfo.languages}
+                      </span>
+                      <span>
+                        <strong className="text-slate-200">Interests:</strong>{" "}
+                        {resumeData.additionalInfo.interests}
+                      </span>
+                    </div>
                   </div>
                 </div>
               </div>
