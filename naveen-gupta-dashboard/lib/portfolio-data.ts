@@ -163,7 +163,7 @@ export const projectsData = [
     category: "AI Tourism Safety Assistant — Agentic RAG Chatbot | Team Size: 1",
     description: "Developed an agentic RAG assistant using LangGraph ReAct to coordinate 19 specialized tools across a 5-tier resilient LLM failover chain (Llama-3.3-70B, GPT-OSS-120B, Qwen-27B). Built a hybrid retrieval pipeline fusing ChromaDB (BGE-small-en-v1.5) with BM25 via Reciprocal Rank Fusion (RRF, k=60) across 5,760+ indexed government (NCRB, NDAP) and Kaggle records, with Pydantic intent classification, semantic deduplication (>=0.92), OpenStreetMap feeds, dual-layer XSS/prompt-injection guardrails, and async FastAPI (92.3% routing accuracy, 100% injection defense, <1.5s latency).",
     tags: ["FastAPI", "LangChain", "LangGraph", "ChromaDB", "Groq", "Streamlit"],
-    liveUrl: "",
+    liveUrl: "https://toursathi.onrender.com/",
     githubUrl: "",
   },
   {
